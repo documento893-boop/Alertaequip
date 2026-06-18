@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Títulos */
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    margin-top: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #38bdf8;
+}
+
+/* Formulário */
+form {
+    background: #1e293b;
+    padding: 15px;
+    margin: 20px auto;
+    width: 320px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Botão */
+button {
+    background: #38bdf8;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+/* Itens da lista */
+li {
+    background: #1e293b;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Links */
+a {
+    color: #ef4444;
+    text-decoration: none;
+}
+
+/* Botões dentro da lista */
+li form {
+    display: inline;
+}
+
+li button {
+    width: auto;
+    padding: 5px 8px;
+    margin-left: 5px;
+    font-size: 12px;
+}

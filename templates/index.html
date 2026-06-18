@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>AlertEquip</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>📊 Dashboard AlertEquip</h1>
+
+<h2>Total de equipamentos: {{ total }}</h2>
+
+<h2>Cadastrar equipamento</h2>
+
+<form method="POST">
+    <input name="nome" placeholder="Nome">
+    <input name="tag" placeholder="TAG">
+    <button type="submit">Salvar</button>
+</form>
+
+<hr>
+
+<h2>Lista de equipamentos</h2>
+
+<ul>
+{% for e in equipamentos %}
+    <li>
+        {{ e[1] }} - {{ e[2] }}
+
+        <a href="/editar/{{ e[0] }}">Editar</a>
+
+        <form action="/apagar/{{ e[0] }}" method="POST" style="display:inline;">
+            <button type="submit">Apagar</button>
+        </form>
+    </li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
